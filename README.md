@@ -1,6 +1,6 @@
 # 📈 Meu Trending do GitHub
 
-> Atualizado automaticamente em **03/12/2026 às 10:49** (horário de Brasília).  
+> Atualizado automaticamente em **04/12/2026 às 16:53** (horário de Brasília).  
 > Fonte: [GitHub Trending](https://github.com/trending?since=weekly) e API de busca do GitHub.
 
 ## Sumário
@@ -18,68 +18,67 @@ _Projetos que mais ganharam estrelas nos últimos 7 dias._
 
 | # | Projeto | ⭐ na semana | ⭐ total | Linguagem | Descrição |
 |---|---|---:|---:|---|---|
-| 1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | +1.177 | 16.293 | TypeScript | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, a… |
-| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +2.668 | 15.973 | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standar… |
-| 3 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | +1.420 | 12.474 | TypeScript | Keep your coding agent up to date with the latest web best practices |
-| 4 | [n8n-io/nod](https://github.com/n8n-io/nod) | +2.709 | 6.418 | TypeScript | Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websi… |
-| 5 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +1.678 | 57.995 | Go | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipeline… |
-| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +4.684 | 79.983 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Po… |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +922 | 60.314 | TypeScript | Chrome DevTools for coding agents |
-| 8 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | +1.076 | 9.594 | Python | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screener… |
-| 9 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | +808 | 22.542 | TypeScript | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
-| 10 | [meta/astryx](https://github.com/meta/astryx) | +1.429 | 34.621 | TypeScript | An open source design system that's fully customizable and agent ready |
+| 1 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | +757 | 1.895 | Lean |  |
+| 2 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | +2.043 | 45.456 | Python | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +10.237 | 35.214 | Python | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-rep… |
+| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +4.778 | 22.035 | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 … |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +4.623 | 80.629 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Po… |
+| 6 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | +3.096 | 133.032 |  | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding age… |
+| 7 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | +4.878 | 79.126 | HTML | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types… |
+| 8 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +4.253 | 70.936 | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
+| 9 | [obra/superpowers](https://github.com/obra/superpowers) | +6.302 | 332.765 | Shell | An agentic skills framework & software development methodology that works. |
+| 10 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +2.852 | 16.437 | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standar… |
 
 ## 🐍 Python
 
 | # | Projeto | ⭐ na semana | ⭐ total | Linguagem | Descrição |
 |---|---|---:|---:|---|---|
-| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +4.684 | 79.983 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Po… |
-| 2 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | +1.076 | 9.594 | Python | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screener… |
-| 3 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | +2.675 | 13.899 | Python | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Co… |
-| 4 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | +1.260 | 75.810 | Python | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source mark… |
-| 5 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +196 | 19.884 | Python |  |
-| 6 | [anthropics/skills](https://github.com/anthropics/skills) | +3.361 | 203.907 | Python | Public repository for Agent Skills |
-| 7 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | +3.992 | 75.148 | Python | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 8 | [FujiwaraChoki/supoclip](https://github.com/FujiwaraChoki/supoclip) | +168 | 4.372 | Python | An open-source OpusClip alternative |
-| 9 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | +525 | 34.745 | Python | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods |
-| 10 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | +178 | 5.258 | Python | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn… |
+| 1 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | +2.043 | 45.456 | Python | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +10.237 | 35.214 | Python | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-rep… |
+| 3 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +4.778 | 22.035 | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 … |
+| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +4.623 | 80.629 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Po… |
+| 5 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +4.253 | 70.936 | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
+| 6 | [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | +2.356 | 35.422 | Python | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint pat… |
+| 7 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | +475 | 3.396 | Python | Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and opti… |
+| 8 | [encode/httpx](https://github.com/encode/httpx) | +110 | 15.961 | Python | A next generation HTTP client for Python. 🦋 |
+| 9 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +5.164 | 24.679 | Python | The only downloader you need. 下载器的集大成者。 |
+| 10 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | +744 | 49.151 | Python | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
 
 ## 🗄️ T-SQL / SQL Server
 
 | # | Projeto | ⭐ na semana | ⭐ total | Linguagem | Descrição |
 |---|---|---:|---:|---|---|
-| 1 | [microsoft/fhir-server](https://github.com/microsoft/fhir-server) | +0 | 1.398 | TSQL | A service that implements the FHIR standard |
-| 2 | [lerocha/chinook-database](https://github.com/lerocha/chinook-database) | +4 | 2.651 | TSQL | Sample database for SQL Server, Oracle, MySQL, PostgreSQL, SQLite, DB2 |
-| 3 | [DataWithBaraa/sql-data-warehouse-project](https://github.com/DataWithBaraa/sql-data-warehouse-project) | +10 | 1.103 | TSQL | Build a data warehouse in SQL Server from two source systems, a CRM and an ERP, through bronze, silver and gold. The fi… |
-| 4 | [DataWithBaraa/sql-ultimate-course](https://github.com/DataWithBaraa/sql-ultimate-course) | +22 | 1.740 | TSQL | The materials of the free 30-hour SQL course: the databases for SQL Server, MySQL and PostgreSQL, every query of the 41… |
+| 1 | [DataWithBaraa/sql-ultimate-course](https://github.com/DataWithBaraa/sql-ultimate-course) | +20 | 1.741 | TSQL | The materials of the free 30-hour SQL course: the databases for SQL Server, MySQL and PostgreSQL, every query of the 41… |
+| 2 | [microsoft/fhir-server](https://github.com/microsoft/fhir-server) | +1 | 1.399 | TSQL | A service that implements the FHIR standard |
 
 ## 🏛️ Delphi / Pascal
 
 | # | Projeto | ⭐ na semana | ⭐ total | Linguagem | Descrição |
 |---|---|---:|---:|---|---|
-| 1 | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | +34 | 4.883 | Pascal | Double Commander is a free cross platform open source file manager with two panels side by side. |
-| 2 | [stascorp/rdpwrap](https://github.com/stascorp/rdpwrap) | +14 | 17.038 | Pascal | RDP Wrapper Library |
-| 3 | [cheat-engine/cheat-engine](https://github.com/cheat-engine/cheat-engine) | +48 | 19.564 | Pascal | Cheat Engine. A development environment focused on modding |
-| 4 | [benjamimgois/goverlay](https://github.com/benjamimgois/goverlay) | +21 | 1.644 | Pascal | Goverlay is an easy graphical interface to configure linux gaming applications |
-| 5 | [peazip/PeaZip](https://github.com/peazip/PeaZip) | +40 | 8.229 | Pascal | Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, co… |
-| 6 | [transmission-remote-gui/transgui](https://github.com/transmission-remote-gui/transgui) | +2 | 3.478 | Pascal | 🧲 A feature rich cross platform Transmission BitTorrent client. Faster and has more functionality than the built-in web… |
-| 7 | [project-jedi/jcl](https://github.com/project-jedi/jcl) | +0 | 724 | Pascal | JEDI Code Library |
-| 8 | [FrankBijnen/ExifToolGui](https://github.com/FrankBijnen/ExifToolGui) | +7 | 1.076 | Pascal | A GUI for ExifTool |
-| 9 | [jrsoftware/issrc](https://github.com/jrsoftware/issrc) | +15 | 5.800 | Pascal | Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since it… |
-| 10 | [nofeletru/UsbAsp-flash](https://github.com/nofeletru/UsbAsp-flash) | +3 | 1.423 | Pascal | Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, CH347, UsbAsp, AVRISP(… |
+| 1 | [cheat-engine/cheat-engine](https://github.com/cheat-engine/cheat-engine) | +49 | 19.569 | Pascal | Cheat Engine. A development environment focused on modding |
+| 2 | [stascorp/rdpwrap](https://github.com/stascorp/rdpwrap) | +16 | 17.041 | Pascal | RDP Wrapper Library |
+| 3 | [jaenicke/DelphiRefactoringLight](https://github.com/jaenicke/DelphiRefactoringLight) | +2 | 48 | Pascal | This expert for the Delphi IDE brings back some refactoring based on the DelphiLSP |
+| 4 | [jrsoftware/issrc](https://github.com/jrsoftware/issrc) | +18 | 5.803 | Pascal | Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since it… |
+| 5 | [nofeletru/UsbAsp-flash](https://github.com/nofeletru/UsbAsp-flash) | +3 | 1.423 | Pascal | Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, CH347, UsbAsp, AVRISP(… |
+| 6 | [UltraStar-Deluxe/USDX](https://github.com/UltraStar-Deluxe/USDX) | +6 | 1.324 | Pascal | The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar™ |
+| 7 | [benjamimgois/goverlay](https://github.com/benjamimgois/goverlay) | +18 | 1.645 | Pascal | Goverlay is an easy graphical interface to configure linux gaming applications |
+| 8 | [Embarcadero/Dev-Cpp](https://github.com/Embarcadero/Dev-Cpp) | +5 | 3.055 | Pascal | A fast, portable, simple, and free C/C++ IDE |
+| 9 | [peazip/PeaZip](https://github.com/peazip/PeaZip) | +41 | 8.236 | Pascal | Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, co… |
 
 ## ⚡ PowerShell
 
 | # | Projeto | ⭐ na semana | ⭐ total | Linguagem | Descrição |
 |---|---|---:|---:|---|---|
-| 1 | [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) | +127 | 2.555 | PowerShell | Codex skill for removing defensive writing and strengthening prose. |
-| 2 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | +582 | 64.242 | PowerShell | A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as per… |
-| 3 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | +432 | 67.089 | PowerShell | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
-| 4 | [Euro-Office/DesktopEditors](https://github.com/Euro-Office/DesktopEditors) | +65 | 1.097 | PowerShell |  |
-| 5 | [dotnet/core](https://github.com/dotnet/core) | +8 | 22.074 | PowerShell | .NET news, announcements, release notes, and more! |
-| 6 | [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | +174 | 22.400 | PowerShell | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
-| 7 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | +35 | 8.700 | PowerShell | game of active directory |
-| 8 | [microsoft/hve-core](https://github.com/microsoft/hve-core) | +13 | 1.658 | PowerShell | A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your … |
+| 1 | [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | +178 | 22.434 | PowerShell | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. |
+| 2 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | +37 | 8.707 | PowerShell | game of active directory |
+| 3 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | +420 | 67.133 | PowerShell | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
+| 4 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | +568 | 64.350 | PowerShell | A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as per… |
+| 5 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | +456 | 45.751 | PowerShell | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-dema… |
+| 6 | [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) | +120 | 489 | PowerShell | Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentes… |
+| 7 | [secretGeek/AwesomeCSV](https://github.com/secretGeek/AwesomeCSV) | +2 | 962 | PowerShell | 🕶️A curated list of awesome tools for dealing with CSV. |
+| 8 | [Sycnex/Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) | +9 | 18.791 | PowerShell | Script to remove Windows 10 bloatware. |
+| 9 | [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database) | +1 | 1.090 | PowerShell | EhTagTranslation 项目的翻译数据。 |
+| 10 | [iiroak/Kindle-Filler-Disk](https://github.com/iiroak/Kindle-Filler-Disk) | +13 | 549 | PowerShell |  |
 
 ---
 
@@ -91,51 +90,51 @@ _Repositórios criados nos últimos 7 dias, ordenados por estrelas._
 
 | # | Projeto | ⭐ | Linguagem | Descrição |
 |---|---|---:|---|---|
-| 1 | [maam00/fujikit](https://github.com/maam00/fujikit) | 231 | Swift | Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BL… |
-| 2 | [gage-marshall/psx-bios-decomp](https://github.com/gage-marshall/psx-bios-decomp) | 81 | Assembly | Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own… |
-| 3 | [DandanITman/UltimateVibeController](https://github.com/DandanITman/UltimateVibeController) | 65 | JavaScript | Turn a VSD N1 / MiraBox Stream Dock into a live control deck for Claude Code. Raw USB HID, no vendor software. Glance d… |
+| 1 | [maam00/fujikit](https://github.com/maam00/fujikit) | 236 | Swift | Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BL… |
+| 2 | [gage-marshall/psx-bios-decomp](https://github.com/gage-marshall/psx-bios-decomp) | 86 | Assembly | Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own… |
+| 3 | [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) | 86 | JavaScript | 无限N代-反重力 · Antigravity 分层破甲引擎 反重力Gemini 4系列通用破甲 项目由 O站 https://openorigin.link/ 支持构建 |
 | 4 | [wquguru/rea-anything](https://github.com/wquguru/rea-anything) | 55 | Go | 在线版本REA，基于DSH+REA |
-| 5 | [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) | 54 | JavaScript | 无限N代-反重力 · Antigravity 分层破甲引擎 反重力Gemini 4系列通用破甲 项目由 O站 https://openorigin.link/ 支持构建 |
+| 5 | [iampaulc/open-camera-firmware](https://github.com/iampaulc/open-camera-firmware) | 47 | JavaScript | Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera f… |
 
 ## 🤖 LLMs / IA
 
 | # | Projeto | ⭐ | Linguagem | Descrição |
 |---|---|---:|---|---|
-| 1 | [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) | 181 | Python | Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbrea… |
-| 2 | [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) | 162 | Python | Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1 |
-| 3 | [seleniumartifact/t2i-fp8](https://github.com/seleniumartifact/t2i-fp8) | 123 | Python | T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8 |
-| 4 | [capture0x/redwitness](https://github.com/capture0x/redwitness) | 120 | Python | AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG … |
-| 5 | [dualverse-ai/pocketrl](https://github.com/dualverse-ai/pocketrl) | 114 | Python | Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four. |
+| 1 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 369 | Jupyter Notebook | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
+| 2 | [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) | 213 |  | Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v… |
+| 3 | [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) | 210 |  | Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory… |
+| 4 | [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) | 204 | Python | Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbrea… |
+| 5 | [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) | 191 | Python | Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1 |
 
 ## 🦙 IA local (Ollama)
 
 | # | Projeto | ⭐ | Linguagem | Descrição |
 |---|---|---:|---|---|
-| 1 | [Graysons504/liveportrait-webui](https://github.com/Graysons504/liveportrait-webui) | 231 | Python | LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui |
-| 2 | [seleniumartifact/t2i-fp8](https://github.com/seleniumartifact/t2i-fp8) | 123 | Python | T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8 |
-| 3 | [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | 119 | Go | BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLL… |
-| 4 | [lrahimi24/applio-fp8](https://github.com/lrahimi24/applio-fp8) | 106 | Python | Applio, Applio Windows x64 Portable, Applio Local AI WebUI FP8 CUDA Download, Applio Fp8 |
-| 5 | [stokerreplica8211/pony-fp8-x64](https://github.com/stokerreplica8211/pony-fp8-x64) | 91 | Python | Pony, Pony Windows x64 Portable, Pony Local AI WebUI FP8 CUDA Download, Pony Fp8 |
+| 1 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 488 | Python | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-pa… |
+| 2 | [minhdevtry/agy-byom](https://github.com/minhdevtry/agy-byom) | 128 | Go | BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLL… |
+| 3 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 116 |  | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claud… |
+| 4 | [seleniumartifact/t2i-fp8](https://github.com/seleniumartifact/t2i-fp8) | 18 | Python | T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8 |
+| 5 | [openvaffel/openvaffel](https://github.com/openvaffel/openvaffel) | 17 | Rust | Turn any build into a lightweight desktop app with one click, on macOS, Windows |
 
 ## 🗄️ SQL Server
 
 | # | Projeto | ⭐ | Linguagem | Descrição |
 |---|---|---:|---|---|
-| 1 | [andres-aguilar-dev/tablok](https://github.com/andres-aguilar-dev/tablok) | 4 | TypeScript | Fast, lightweight PostgreSQL, SQL Server and SQLite client for macOS and Windows |
-| 2 | [alexbueno0o/keel](https://github.com/alexbueno0o/keel) | 1 | Python | A metadata-driven kernel for business apps on any SQL engine. |
-| 3 | [cas1260/casSQL](https://github.com/cas1260/casSQL) | 1 | Rust | Banco de dados relacional em Rust compatível com Microsoft SQL Server (MS-TDS 7.4/8.0, T-SQL, WAL, MVCC, backup .bak) +… |
-| 4 | [FullStackFlow-dev/Global-API-Intelligence-Platform](https://github.com/FullStackFlow-dev/Global-API-Intelligence-Platform) | 1 | PowerShell | Plateforme d'ingénierie des données et BI dédiée à l'écosystème mondial des Web APIs : pipelines ETL Python, architectu… |
-| 5 | [dogukankosan/LogoMutabakat](https://github.com/dogukankosan/LogoMutabakat) | 1 | C# | LogoMutabakat, Logo ERP kullanıcıları için geliştirilmiş mutabakat yönetim sistemidir. Cari hesap ve bakiye mutabakat s… |
+| 1 | [cas1260/casSQL](https://github.com/cas1260/casSQL) | 2 | Rust | Banco de dados relacional em Rust compatível com Microsoft SQL Server (MS-TDS 7.4/8.0, T-SQL, WAL, MVCC, backup .bak) +… |
+| 2 | [armourinfosec/nexamart-sqli-range](https://github.com/armourinfosec/nexamart-sqli-range) | 2 | Python | Local, self-contained SQL injection training range: a realistic e-commerce shop with 72 labs across MySQL, PostgreSQL, … |
+| 3 | [FullStackFlow-dev/Global-API-Intelligence-Platform](https://github.com/FullStackFlow-dev/Global-API-Intelligence-Platform) | 1 | PowerShell | Plateforme d'ingénierie des données et BI dédiée à l'écosystème mondial des Web APIs : pipelines ETL Python, architectu… |
+| 4 | [dogukankosan/LogoMutabakat](https://github.com/dogukankosan/LogoMutabakat) | 1 | C# | LogoMutabakat, Logo ERP kullanıcıları için geliştirilmiş mutabakat yönetim sistemidir. Cari hesap ve bakiye mutabakat s… |
+| 5 | [bikramtheitguy/odisha-scheme-monitoring](https://github.com/bikramtheitguy/odisha-scheme-monitoring) | 1 | Python | Data quality, reconciliation and governance pipeline for multi-department scheme returns. Odisha case study, simulated … |
 
 ## ⚙️ Automação
 
 | # | Projeto | ⭐ | Linguagem | Descrição |
 |---|---|---:|---|---|
-| 1 | [EMAHUS18/microsoft-office-dabalor](https://github.com/EMAHUS18/microsoft-office-dabalor) | 177 | HTML | Manage Office documents with Dabalor, a Microsoft Office companion tool. |
-| 2 | [Atrophys/acrobat-pro-ranomar-pdf-workspace](https://github.com/Atrophys/acrobat-pro-ranomar-pdf-workspace) | 175 | HTML | Acrobat Pro Ranomar Pdf Workspace structures document review, editing, and export workflows. |
-| 3 | [Hemanthanguru/microsoft-office-pro-madamir](https://github.com/Hemanthanguru/microsoft-office-pro-madamir) | 174 | HTML | Build and manage documents with Microsoft Office Pro Madamir productivity tools. |
-| 4 | [nosyliam/RevolutionMobile](https://github.com/nosyliam/RevolutionMobile) | 100 |  | Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects … |
-| 5 | [ojytebuwolakoru/reddit-scraper](https://github.com/ojytebuwolakoru/reddit-scraper) | 87 | JavaScript | Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, use… |
+| 1 | [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) | 214 |  | Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and … |
+| 2 | [ojytebuwolakoru/reddit-scraper](https://github.com/ojytebuwolakoru/reddit-scraper) | 87 | JavaScript | Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, use… |
+| 3 | [Binaryium78597/fortnite-skin-resp-swapper](https://github.com/Binaryium78597/fortnite-skin-resp-swapper) | 57 | HTML | Fortnite-Skin-Swapper: Standalone 2026 Setup, Ready to Run |
+| 4 | [MaTouNB/JobPilot](https://github.com/MaTouNB/JobPilot) | 36 | Python | Agent-native local job search runtime, dual-layer state machine, live SSE UI, and silent Safari/Chrome driver for BOSS … |
+| 5 | [cporter202/agent-skills-atlas](https://github.com/cporter202/agent-skills-atlas) | 25 |  | Browse 141,783 agent skill listings for Codex, Claude Code, Cursor, and more. Open any skill on Atlas for its install p… |
 
 
 ---

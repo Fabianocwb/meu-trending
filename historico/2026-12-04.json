@@ -1,0 +1,530 @@
+{
+  "gerado_em": "2026-12-04T16:53:00.198745-03:00",
+  "trending": {
+    "🌍 Geral (todas as linguagens)": [
+      {
+        "nome": "anthropics/formal-math",
+        "url": "https://github.com/anthropics/formal-math",
+        "descricao": "",
+        "linguagem": "Lean",
+        "estrelas_total": 1895,
+        "estrelas_periodo": 757
+      },
+      {
+        "nome": "p-e-w/heretic",
+        "url": "https://github.com/p-e-w/heretic",
+        "descricao": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "linguagem": "Python",
+        "estrelas_total": 45456,
+        "estrelas_periodo": 2043
+      },
+      {
+        "nome": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "descricao": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-rep…",
+        "linguagem": "Python",
+        "estrelas_total": 35214,
+        "estrelas_periodo": 10237
+      },
+      {
+        "nome": "zhouxiaoka/autoclip",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "descricao": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 …",
+        "linguagem": "Python",
+        "estrelas_total": 22035,
+        "estrelas_periodo": 4778
+      },
+      {
+        "nome": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "descricao": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Po…",
+        "linguagem": "Python",
+        "estrelas_total": 80629,
+        "estrelas_periodo": 4623
+      },
+      {
+        "nome": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "descricao": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding age…",
+        "linguagem": "",
+        "estrelas_total": 133032,
+        "estrelas_periodo": 3096
+      },
+      {
+        "nome": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "descricao": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types…",
+        "linguagem": "HTML",
+        "estrelas_total": 79126,
+        "estrelas_periodo": 4878
+      },
+      {
+        "nome": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "descricao": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "linguagem": "Python",
+        "estrelas_total": 70936,
+        "estrelas_periodo": 4253
+      },
+      {
+        "nome": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "descricao": "An agentic skills framework & software development methodology that works.",
+        "linguagem": "Shell",
+        "estrelas_total": 332765,
+        "estrelas_periodo": 6302
+      },
+      {
+        "nome": "google-labs-code/stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "descricao": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standar…",
+        "linguagem": "TypeScript",
+        "estrelas_total": 16437,
+        "estrelas_periodo": 2852
+      }
+    ],
+    "🐍 Python": [
+      {
+        "nome": "p-e-w/heretic",
+        "url": "https://github.com/p-e-w/heretic",
+        "descricao": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "linguagem": "Python",
+        "estrelas_total": 45456,
+        "estrelas_periodo": 2043
+      },
+      {
+        "nome": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "descricao": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-rep…",
+        "linguagem": "Python",
+        "estrelas_total": 35214,
+        "estrelas_periodo": 10237
+      },
+      {
+        "nome": "zhouxiaoka/autoclip",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "descricao": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 …",
+        "linguagem": "Python",
+        "estrelas_total": 22035,
+        "estrelas_periodo": 4778
+      },
+      {
+        "nome": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "descricao": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Po…",
+        "linguagem": "Python",
+        "estrelas_total": 80629,
+        "estrelas_periodo": 4623
+      },
+      {
+        "nome": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "descricao": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "linguagem": "Python",
+        "estrelas_total": 70936,
+        "estrelas_periodo": 4253
+      },
+      {
+        "nome": "CloakHQ/CloakBrowser",
+        "url": "https://github.com/CloakHQ/CloakBrowser",
+        "descricao": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint pat…",
+        "linguagem": "Python",
+        "estrelas_total": 35422,
+        "estrelas_periodo": 2356
+      },
+      {
+        "nome": "majidmanzarpour/threejs-game-skills",
+        "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+        "descricao": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and opti…",
+        "linguagem": "Python",
+        "estrelas_total": 3396,
+        "estrelas_periodo": 475
+      },
+      {
+        "nome": "encode/httpx",
+        "url": "https://github.com/encode/httpx",
+        "descricao": "A next generation HTTP client for Python. 🦋",
+        "linguagem": "Python",
+        "estrelas_total": 15961,
+        "estrelas_periodo": 110
+      },
+      {
+        "nome": "XiaoYouChR/Ghost-Downloader-3",
+        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "descricao": "The only downloader you need. 下载器的集大成者。",
+        "linguagem": "Python",
+        "estrelas_total": 24679,
+        "estrelas_periodo": 5164
+      },
+      {
+        "nome": "anthropics/claude-plugins-official",
+        "url": "https://github.com/anthropics/claude-plugins-official",
+        "descricao": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+        "linguagem": "Python",
+        "estrelas_total": 49151,
+        "estrelas_periodo": 744
+      }
+    ],
+    "🗄️ T-SQL / SQL Server": [
+      {
+        "nome": "DataWithBaraa/sql-ultimate-course",
+        "url": "https://github.com/DataWithBaraa/sql-ultimate-course",
+        "descricao": "The materials of the free 30-hour SQL course: the databases for SQL Server, MySQL and PostgreSQL, every query of the 41…",
+        "linguagem": "TSQL",
+        "estrelas_total": 1741,
+        "estrelas_periodo": 20
+      },
+      {
+        "nome": "microsoft/fhir-server",
+        "url": "https://github.com/microsoft/fhir-server",
+        "descricao": "A service that implements the FHIR standard",
+        "linguagem": "TSQL",
+        "estrelas_total": 1399,
+        "estrelas_periodo": 1
+      }
+    ],
+    "🏛️ Delphi / Pascal": [
+      {
+        "nome": "cheat-engine/cheat-engine",
+        "url": "https://github.com/cheat-engine/cheat-engine",
+        "descricao": "Cheat Engine. A development environment focused on modding",
+        "linguagem": "Pascal",
+        "estrelas_total": 19569,
+        "estrelas_periodo": 49
+      },
+      {
+        "nome": "stascorp/rdpwrap",
+        "url": "https://github.com/stascorp/rdpwrap",
+        "descricao": "RDP Wrapper Library",
+        "linguagem": "Pascal",
+        "estrelas_total": 17041,
+        "estrelas_periodo": 16
+      },
+      {
+        "nome": "jaenicke/DelphiRefactoringLight",
+        "url": "https://github.com/jaenicke/DelphiRefactoringLight",
+        "descricao": "This expert for the Delphi IDE brings back some refactoring based on the DelphiLSP",
+        "linguagem": "Pascal",
+        "estrelas_total": 48,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "jrsoftware/issrc",
+        "url": "https://github.com/jrsoftware/issrc",
+        "descricao": "Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since it…",
+        "linguagem": "Pascal",
+        "estrelas_total": 5803,
+        "estrelas_periodo": 18
+      },
+      {
+        "nome": "nofeletru/UsbAsp-flash",
+        "url": "https://github.com/nofeletru/UsbAsp-flash",
+        "descricao": "Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, CH347, UsbAsp, AVRISP(…",
+        "linguagem": "Pascal",
+        "estrelas_total": 1423,
+        "estrelas_periodo": 3
+      },
+      {
+        "nome": "UltraStar-Deluxe/USDX",
+        "url": "https://github.com/UltraStar-Deluxe/USDX",
+        "descricao": "The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar™",
+        "linguagem": "Pascal",
+        "estrelas_total": 1324,
+        "estrelas_periodo": 6
+      },
+      {
+        "nome": "benjamimgois/goverlay",
+        "url": "https://github.com/benjamimgois/goverlay",
+        "descricao": "Goverlay is an easy graphical interface to configure linux gaming applications",
+        "linguagem": "Pascal",
+        "estrelas_total": 1645,
+        "estrelas_periodo": 18
+      },
+      {
+        "nome": "Embarcadero/Dev-Cpp",
+        "url": "https://github.com/Embarcadero/Dev-Cpp",
+        "descricao": "A fast, portable, simple, and free C/C++ IDE",
+        "linguagem": "Pascal",
+        "estrelas_total": 3055,
+        "estrelas_periodo": 5
+      },
+      {
+        "nome": "peazip/PeaZip",
+        "url": "https://github.com/peazip/PeaZip",
+        "descricao": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, co…",
+        "linguagem": "Pascal",
+        "estrelas_total": 8236,
+        "estrelas_periodo": 41
+      }
+    ],
+    "⚡ PowerShell": [
+      {
+        "nome": "Atlas-OS/Atlas",
+        "url": "https://github.com/Atlas-OS/Atlas",
+        "descricao": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 22434,
+        "estrelas_periodo": 178
+      },
+      {
+        "nome": "Orange-Cyberdefense/GOAD",
+        "url": "https://github.com/Orange-Cyberdefense/GOAD",
+        "descricao": "game of active directory",
+        "linguagem": "PowerShell",
+        "estrelas_total": 8707,
+        "estrelas_periodo": 37
+      },
+      {
+        "nome": "ChrisTitusTech/winutil",
+        "url": "https://github.com/ChrisTitusTech/winutil",
+        "descricao": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+        "linguagem": "PowerShell",
+        "estrelas_total": 67133,
+        "estrelas_periodo": 420
+      },
+      {
+        "nome": "Raphire/Win11Debloat",
+        "url": "https://github.com/Raphire/Win11Debloat",
+        "descricao": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as per…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 64350,
+        "estrelas_periodo": 568
+      },
+      {
+        "nome": "zhaoxuya520/reverse-skill",
+        "url": "https://github.com/zhaoxuya520/reverse-skill",
+        "descricao": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-dema…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 45751,
+        "estrelas_periodo": 456
+      },
+      {
+        "nome": "dhicoc/dsh-reverse-skill",
+        "url": "https://github.com/dhicoc/dsh-reverse-skill",
+        "descricao": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentes…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 489,
+        "estrelas_periodo": 120
+      },
+      {
+        "nome": "secretGeek/AwesomeCSV",
+        "url": "https://github.com/secretGeek/AwesomeCSV",
+        "descricao": "🕶️A curated list of awesome tools for dealing with CSV.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 962,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "Sycnex/Windows10Debloater",
+        "url": "https://github.com/Sycnex/Windows10Debloater",
+        "descricao": "Script to remove Windows 10 bloatware.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 18791,
+        "estrelas_periodo": 9
+      },
+      {
+        "nome": "EhTagTranslation/Database",
+        "url": "https://github.com/EhTagTranslation/Database",
+        "descricao": "EhTagTranslation 项目的翻译数据。",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1090,
+        "estrelas_periodo": 1
+      },
+      {
+        "nome": "iiroak/Kindle-Filler-Disk",
+        "url": "https://github.com/iiroak/Kindle-Filler-Disk",
+        "descricao": "",
+        "linguagem": "PowerShell",
+        "estrelas_total": 549,
+        "estrelas_periodo": 13
+      }
+    ]
+  },
+  "temas": {
+    "🔍 Engenharia reversa": [
+      {
+        "nome": "maam00/fujikit",
+        "url": "https://github.com/maam00/fujikit",
+        "descricao": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BL…",
+        "linguagem": "Swift",
+        "estrelas_total": 236
+      },
+      {
+        "nome": "gage-marshall/psx-bios-decomp",
+        "url": "https://github.com/gage-marshall/psx-bios-decomp",
+        "descricao": "Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source tree with Sony's own…",
+        "linguagem": "Assembly",
+        "estrelas_total": 86
+      },
+      {
+        "nome": "Minglink/Antigravity-jailbreak",
+        "url": "https://github.com/Minglink/Antigravity-jailbreak",
+        "descricao": "无限N代-反重力 · Antigravity 分层破甲引擎 反重力Gemini 4系列通用破甲 项目由 O站 https://openorigin.link/ 支持构建",
+        "linguagem": "JavaScript",
+        "estrelas_total": 86
+      },
+      {
+        "nome": "wquguru/rea-anything",
+        "url": "https://github.com/wquguru/rea-anything",
+        "descricao": "在线版本REA，基于DSH+REA",
+        "linguagem": "Go",
+        "estrelas_total": 55
+      },
+      {
+        "nome": "iampaulc/open-camera-firmware",
+        "url": "https://github.com/iampaulc/open-camera-firmware",
+        "descricao": "Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera f…",
+        "linguagem": "JavaScript",
+        "estrelas_total": 47
+      }
+    ],
+    "🤖 LLMs / IA": [
+      {
+        "nome": "l0K1ngg/how-to-train-your-gpt-zh",
+        "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+        "descricao": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+        "linguagem": "Jupyter Notebook",
+        "estrelas_total": 369
+      },
+      {
+        "nome": "ForceCarpenterHearth/freellmapi-hub",
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+        "descricao": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v…",
+        "linguagem": "",
+        "estrelas_total": 213
+      },
+      {
+        "nome": "scarletdonorhovel/kiri-agent-extended",
+        "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+        "descricao": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory…",
+        "linguagem": "",
+        "estrelas_total": 210
+      },
+      {
+        "nome": "Oathbreaker-AI/oathburn",
+        "url": "https://github.com/Oathbreaker-AI/oathburn",
+        "descricao": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbrea…",
+        "linguagem": "Python",
+        "estrelas_total": 204
+      },
+      {
+        "nome": "zellige-ai/basinkv",
+        "url": "https://github.com/zellige-ai/basinkv",
+        "descricao": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+        "linguagem": "Python",
+        "estrelas_total": 191
+      }
+    ],
+    "🦙 IA local (Ollama)": [
+      {
+        "nome": "seeARMS/keystone",
+        "url": "https://github.com/seeARMS/keystone",
+        "descricao": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-pa…",
+        "linguagem": "Python",
+        "estrelas_total": 488
+      },
+      {
+        "nome": "minhdevtry/agy-byom",
+        "url": "https://github.com/minhdevtry/agy-byom",
+        "descricao": "BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLL…",
+        "linguagem": "Go",
+        "estrelas_total": 128
+      },
+      {
+        "nome": "okimesem1983/blender-ai-mcp-addon",
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "descricao": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claud…",
+        "linguagem": "",
+        "estrelas_total": 116
+      },
+      {
+        "nome": "seleniumartifact/t2i-fp8",
+        "url": "https://github.com/seleniumartifact/t2i-fp8",
+        "descricao": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
+        "linguagem": "Python",
+        "estrelas_total": 18
+      },
+      {
+        "nome": "openvaffel/openvaffel",
+        "url": "https://github.com/openvaffel/openvaffel",
+        "descricao": "Turn any build into a lightweight desktop app with one click, on macOS, Windows",
+        "linguagem": "Rust",
+        "estrelas_total": 17
+      }
+    ],
+    "🗄️ SQL Server": [
+      {
+        "nome": "cas1260/casSQL",
+        "url": "https://github.com/cas1260/casSQL",
+        "descricao": "Banco de dados relacional em Rust compatível com Microsoft SQL Server (MS-TDS 7.4/8.0, T-SQL, WAL, MVCC, backup .bak) +…",
+        "linguagem": "Rust",
+        "estrelas_total": 2
+      },
+      {
+        "nome": "armourinfosec/nexamart-sqli-range",
+        "url": "https://github.com/armourinfosec/nexamart-sqli-range",
+        "descricao": "Local, self-contained SQL injection training range: a realistic e-commerce shop with 72 labs across MySQL, PostgreSQL, …",
+        "linguagem": "Python",
+        "estrelas_total": 2
+      },
+      {
+        "nome": "FullStackFlow-dev/Global-API-Intelligence-Platform",
+        "url": "https://github.com/FullStackFlow-dev/Global-API-Intelligence-Platform",
+        "descricao": "Plateforme d'ingénierie des données et BI dédiée à l'écosystème mondial des Web APIs : pipelines ETL Python, architectu…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1
+      },
+      {
+        "nome": "dogukankosan/LogoMutabakat",
+        "url": "https://github.com/dogukankosan/LogoMutabakat",
+        "descricao": "LogoMutabakat, Logo ERP kullanıcıları için geliştirilmiş mutabakat yönetim sistemidir. Cari hesap ve bakiye mutabakat s…",
+        "linguagem": "C#",
+        "estrelas_total": 1
+      },
+      {
+        "nome": "bikramtheitguy/odisha-scheme-monitoring",
+        "url": "https://github.com/bikramtheitguy/odisha-scheme-monitoring",
+        "descricao": "Data quality, reconciliation and governance pipeline for multi-department scheme returns. Odisha case study, simulated …",
+        "linguagem": "Python",
+        "estrelas_total": 1
+      }
+    ],
+    "⚙️ Automação": [
+      {
+        "nome": "NinjaStation/phonebox-pro",
+        "url": "https://github.com/NinjaStation/phonebox-pro",
+        "descricao": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and …",
+        "linguagem": "",
+        "estrelas_total": 214
+      },
+      {
+        "nome": "ojytebuwolakoru/reddit-scraper",
+        "url": "https://github.com/ojytebuwolakoru/reddit-scraper",
+        "descricao": "Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, use…",
+        "linguagem": "JavaScript",
+        "estrelas_total": 87
+      },
+      {
+        "nome": "Binaryium78597/fortnite-skin-resp-swapper",
+        "url": "https://github.com/Binaryium78597/fortnite-skin-resp-swapper",
+        "descricao": "Fortnite-Skin-Swapper: Standalone 2026 Setup, Ready to Run",
+        "linguagem": "HTML",
+        "estrelas_total": 57
+      },
+      {
+        "nome": "MaTouNB/JobPilot",
+        "url": "https://github.com/MaTouNB/JobPilot",
+        "descricao": "Agent-native local job search runtime, dual-layer state machine, live SSE UI, and silent Safari/Chrome driver for BOSS …",
+        "linguagem": "Python",
+        "estrelas_total": 36
+      },
+      {
+        "nome": "cporter202/agent-skills-atlas",
+        "url": "https://github.com/cporter202/agent-skills-atlas",
+        "descricao": "Browse 141,783 agent skill listings for Codex, Claude Code, Cursor, and more. Open any skill on Atlas for its install p…",
+        "linguagem": "",
+        "estrelas_total": 25
+      }
+    ]
+  }
+}
