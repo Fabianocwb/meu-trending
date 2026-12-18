@@ -1,0 +1,554 @@
+{
+  "gerado_em": "2026-12-18T13:54:45.048861-03:00",
+  "trending": {
+    "🌍 Geral (todas as linguagens)": [
+      {
+        "nome": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "descricao": "Autonomous Hacking Agent for Red Team",
+        "linguagem": "Python",
+        "estrelas_total": 19802,
+        "estrelas_periodo": 8324
+      },
+      {
+        "nome": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "descricao": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 / Cross-platform adult content client for images, videos, …",
+        "linguagem": "TypeScript",
+        "estrelas_total": 19806,
+        "estrelas_periodo": 13305
+      },
+      {
+        "nome": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "descricao": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99…",
+        "linguagem": "JavaScript",
+        "estrelas_total": 42425,
+        "estrelas_periodo": 6461
+      },
+      {
+        "nome": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "descricao": "OpenAI Plugins",
+        "linguagem": "JavaScript",
+        "estrelas_total": 11877,
+        "estrelas_periodo": 2209
+      },
+      {
+        "nome": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "descricao": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / …",
+        "linguagem": "Python",
+        "estrelas_total": 25782,
+        "estrelas_periodo": 4378
+      },
+      {
+        "nome": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "descricao": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "linguagem": "Rust",
+        "estrelas_total": 25814,
+        "estrelas_periodo": 11560
+      },
+      {
+        "nome": "zed-industries/gpui",
+        "url": "https://github.com/zed-industries/gpui",
+        "descricao": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "linguagem": "Rust",
+        "estrelas_total": 7718,
+        "estrelas_periodo": 3244
+      },
+      {
+        "nome": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "descricao": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "linguagem": "HTML",
+        "estrelas_total": 73261,
+        "estrelas_periodo": 2256
+      },
+      {
+        "nome": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "descricao": "",
+        "linguagem": "Lua",
+        "estrelas_total": 2329,
+        "estrelas_periodo": 307
+      },
+      {
+        "nome": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "descricao": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wo…",
+        "linguagem": "Rust",
+        "estrelas_total": 22163,
+        "estrelas_periodo": 5835
+      }
+    ],
+    "🐍 Python": [
+      {
+        "nome": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "descricao": "Autonomous Hacking Agent for Red Team",
+        "linguagem": "Python",
+        "estrelas_total": 19803,
+        "estrelas_periodo": 8324
+      },
+      {
+        "nome": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "descricao": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / …",
+        "linguagem": "Python",
+        "estrelas_total": 25782,
+        "estrelas_periodo": 4378
+      },
+      {
+        "nome": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "descricao": "The agent that grows with you",
+        "linguagem": "Python",
+        "estrelas_total": 274176,
+        "estrelas_periodo": 4257
+      },
+      {
+        "nome": "shiyu-coder/Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "descricao": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "linguagem": "Python",
+        "estrelas_total": 50120,
+        "estrelas_periodo": 1358
+      },
+      {
+        "nome": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "descricao": "Skills for the Gemini API, SDK and model/agent interactions",
+        "linguagem": "Python",
+        "estrelas_total": 6455,
+        "estrelas_periodo": 570
+      },
+      {
+        "nome": "forcedotcom/sf-skills",
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "descricao": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible w…",
+        "linguagem": "Python",
+        "estrelas_total": 1776,
+        "estrelas_periodo": 506
+      },
+      {
+        "nome": "future-agi/future-agi",
+        "url": "https://github.com/future-agi/future-agi",
+        "descricao": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Eval…",
+        "linguagem": "Python",
+        "estrelas_total": 3089,
+        "estrelas_periodo": 684
+      },
+      {
+        "nome": "KKKKhazix/khazix-skills",
+        "url": "https://github.com/KKKKhazix/khazix-skills",
+        "descricao": "数字生命卡兹克开源的 AI Skills 合集 / agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude…",
+        "linguagem": "Python",
+        "estrelas_total": 24213,
+        "estrelas_periodo": 952
+      },
+      {
+        "nome": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "descricao": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or re…",
+        "linguagem": "Python",
+        "estrelas_total": 13394,
+        "estrelas_periodo": 2355
+      },
+      {
+        "nome": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "descricao": "Hindsight: Agent Memory That Learns",
+        "linguagem": "Python",
+        "estrelas_total": 74780,
+        "estrelas_periodo": 6103
+      }
+    ],
+    "🗄️ T-SQL / SQL Server": [
+      {
+        "nome": "DataWithBaraa/sql-data-warehouse-project",
+        "url": "https://github.com/DataWithBaraa/sql-data-warehouse-project",
+        "descricao": "Build a data warehouse in SQL Server from two source systems, a CRM and an ERP, through bronze, silver and gold. The fi…",
+        "linguagem": "TSQL",
+        "estrelas_total": 1128,
+        "estrelas_periodo": 17
+      },
+      {
+        "nome": "DataWithBaraa/sql-ultimate-course",
+        "url": "https://github.com/DataWithBaraa/sql-ultimate-course",
+        "descricao": "The materials of the free 30-hour SQL course: the databases for SQL Server, MySQL and PostgreSQL, every query of the 41…",
+        "linguagem": "TSQL",
+        "estrelas_total": 1775,
+        "estrelas_periodo": 16
+      },
+      {
+        "nome": "microsoft/fhir-server",
+        "url": "https://github.com/microsoft/fhir-server",
+        "descricao": "A service that implements the FHIR standard",
+        "linguagem": "TSQL",
+        "estrelas_total": 1406,
+        "estrelas_periodo": 4
+      },
+      {
+        "nome": "MemberJunction/MJ",
+        "url": "https://github.com/MemberJunction/MJ",
+        "descricao": "Main MemberJunction Repository",
+        "linguagem": "TSQL",
+        "estrelas_total": 35,
+        "estrelas_periodo": 0
+      }
+    ],
+    "🏛️ Delphi / Pascal": [
+      {
+        "nome": "doublecmd/doublecmd",
+        "url": "https://github.com/doublecmd/doublecmd",
+        "descricao": "Double Commander is a free cross platform open source file manager with two panels side by side.",
+        "linguagem": "Pascal",
+        "estrelas_total": 4947,
+        "estrelas_periodo": 31
+      },
+      {
+        "nome": "stascorp/rdpwrap",
+        "url": "https://github.com/stascorp/rdpwrap",
+        "descricao": "RDP Wrapper Library",
+        "linguagem": "Pascal",
+        "estrelas_total": 17077,
+        "estrelas_periodo": 20
+      },
+      {
+        "nome": "UltraStar-Deluxe/USDX",
+        "url": "https://github.com/UltraStar-Deluxe/USDX",
+        "descricao": "The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar™",
+        "linguagem": "Pascal",
+        "estrelas_total": 1332,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "geby/synapse",
+        "url": "https://github.com/geby/synapse",
+        "descricao": "Synapse TCP/IP library for Delphi and Freepascal",
+        "linguagem": "Pascal",
+        "estrelas_total": 161,
+        "estrelas_periodo": 1
+      },
+      {
+        "nome": "graemeg/blaise",
+        "url": "https://github.com/graemeg/blaise",
+        "descricao": "A modern, self-hosting Object Pascal compiler built for 2026 onwards. Zero legacy, full ARC, and unified UTF-8.",
+        "linguagem": "Pascal",
+        "estrelas_total": 335,
+        "estrelas_periodo": 7
+      },
+      {
+        "nome": "HeidiSQL/HeidiSQL",
+        "url": "https://github.com/HeidiSQL/HeidiSQL",
+        "descricao": "A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interbase and Firebird, written in De…",
+        "linguagem": "Pascal",
+        "estrelas_total": 6362,
+        "estrelas_periodo": 13
+      },
+      {
+        "nome": "cheat-engine/cheat-engine",
+        "url": "https://github.com/cheat-engine/cheat-engine",
+        "descricao": "Cheat Engine. A development environment focused on modding",
+        "linguagem": "Pascal",
+        "estrelas_total": 19676,
+        "estrelas_periodo": 52
+      },
+      {
+        "nome": "nofeletru/UsbAsp-flash",
+        "url": "https://github.com/nofeletru/UsbAsp-flash",
+        "descricao": "Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, CH347, UsbAsp, AVRISP(…",
+        "linguagem": "Pascal",
+        "estrelas_total": 1428,
+        "estrelas_periodo": 3
+      },
+      {
+        "nome": "transmission-remote-gui/transgui",
+        "url": "https://github.com/transmission-remote-gui/transgui",
+        "descricao": "🧲 A feature rich cross platform Transmission BitTorrent client. Faster and has more functionality than the built-in web…",
+        "linguagem": "Pascal",
+        "estrelas_total": 3477,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "jrsoftware/issrc",
+        "url": "https://github.com/jrsoftware/issrc",
+        "descricao": "Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since it…",
+        "linguagem": "Pascal",
+        "estrelas_total": 5825,
+        "estrelas_periodo": 13
+      }
+    ],
+    "⚡ PowerShell": [
+      {
+        "nome": "Orange-Cyberdefense/GOAD",
+        "url": "https://github.com/Orange-Cyberdefense/GOAD",
+        "descricao": "game of active directory",
+        "linguagem": "PowerShell",
+        "estrelas_total": 8872,
+        "estrelas_periodo": 139
+      },
+      {
+        "nome": "microsoft/hve-core",
+        "url": "https://github.com/microsoft/hve-core",
+        "descricao": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your …",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1699,
+        "estrelas_periodo": 26
+      },
+      {
+        "nome": "Raphire/Win11Debloat",
+        "url": "https://github.com/Raphire/Win11Debloat",
+        "descricao": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as per…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 65996,
+        "estrelas_periodo": 654
+      },
+      {
+        "nome": "zhaoxuya520/reverse-skill",
+        "url": "https://github.com/zhaoxuya520/reverse-skill",
+        "descricao": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-dema…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 46565,
+        "estrelas_periodo": 506
+      },
+      {
+        "nome": "ScoopInstaller/Extras",
+        "url": "https://github.com/ScoopInstaller/Extras",
+        "descricao": "📦 The Extras bucket for Scoop.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 2193,
+        "estrelas_periodo": 1
+      },
+      {
+        "nome": "ChrisTitusTech/winutil",
+        "url": "https://github.com/ChrisTitusTech/winutil",
+        "descricao": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+        "linguagem": "PowerShell",
+        "estrelas_total": 68082,
+        "estrelas_periodo": 488
+      },
+      {
+        "nome": "actions/runner-images",
+        "url": "https://github.com/actions/runner-images",
+        "descricao": "GitHub Actions runner images",
+        "linguagem": "PowerShell",
+        "estrelas_total": 13659,
+        "estrelas_periodo": 25
+      },
+      {
+        "nome": "ScoopInstaller/Scoop",
+        "url": "https://github.com/ScoopInstaller/Scoop",
+        "descricao": "A command-line installer for Windows.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 24905,
+        "estrelas_periodo": 34
+      },
+      {
+        "nome": "microsoft/MSRC-Microsoft-Security-Updates-API",
+        "url": "https://github.com/microsoft/MSRC-Microsoft-Security-Updates-API",
+        "descricao": "Repo with getting started projects for the Microsoft Security Updates API (msrc.microsoft.com/update-guide)",
+        "linguagem": "PowerShell",
+        "estrelas_total": 544,
+        "estrelas_periodo": 6
+      },
+      {
+        "nome": "EhTagTranslation/Database",
+        "url": "https://github.com/EhTagTranslation/Database",
+        "descricao": "EhTagTranslation 项目的翻译数据。",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1109,
+        "estrelas_periodo": 14
+      }
+    ]
+  },
+  "temas": {
+    "🔍 Engenharia reversa": [
+      {
+        "nome": "Exploit-Garbage/Plumb",
+        "url": "https://github.com/Exploit-Garbage/Plumb",
+        "descricao": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, l…",
+        "linguagem": "Python",
+        "estrelas_total": 839
+      },
+      {
+        "nome": "ampm801031-ux/ninebot-tft-miui-firmware",
+        "url": "https://github.com/ampm801031-ux/ninebot-tft-miui-firmware",
+        "descricao": "九号 TFT 仪表 2.5.15「米系」主题固件归档",
+        "linguagem": "Python",
+        "estrelas_total": 396
+      },
+      {
+        "nome": "Loop16-art/specialk-windows-game-mod-framework",
+        "url": "https://github.com/Loop16-art/specialk-windows-game-mod-framework",
+        "descricao": "Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency a…",
+        "linguagem": "C++",
+        "estrelas_total": 226
+      },
+      {
+        "nome": "pedro-wright/marmoset-hexels-4",
+        "url": "https://github.com/pedro-wright/marmoset-hexels-4",
+        "descricao": "Marmoset Hexels 4 brings the studio's grid-based vector art tool to Windows illustrators, with polygonal tiling and pix…",
+        "linguagem": "Rust",
+        "estrelas_total": 217
+      },
+      {
+        "nome": "commitweb63/rizin-cutter",
+        "url": "https://github.com/commitweb63/rizin-cutter",
+        "descricao": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Window…",
+        "linguagem": "Rust",
+        "estrelas_total": 191
+      }
+    ],
+    "🤖 LLMs / IA": [
+      {
+        "nome": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "descricao": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any m…",
+        "linguagem": "Python",
+        "estrelas_total": 29605
+      },
+      {
+        "nome": "TianyuCodings/NanoSkydive",
+        "url": "https://github.com/TianyuCodings/NanoSkydive",
+        "descricao": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web pa…",
+        "linguagem": "Python",
+        "estrelas_total": 147
+      },
+      {
+        "nome": "kendrekaran/glide",
+        "url": "https://github.com/kendrekaran/glide",
+        "descricao": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini,…",
+        "linguagem": "Swift",
+        "estrelas_total": 141
+      },
+      {
+        "nome": "Joker-x-dev/DeftHand",
+        "url": "https://github.com/Joker-x-dev/DeftHand",
+        "descricao": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and m…",
+        "linguagem": "Kotlin",
+        "estrelas_total": 131
+      },
+      {
+        "nome": "yyexee/stocks-agent",
+        "url": "https://github.com/yyexee/stocks-agent",
+        "descricao": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was…",
+        "linguagem": "Python",
+        "estrelas_total": 103
+      }
+    ],
+    "🦙 IA local (Ollama)": [
+      {
+        "nome": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "descricao": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text …",
+        "linguagem": "JavaScript",
+        "estrelas_total": 5505
+      },
+      {
+        "nome": "lymvista/DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "descricao": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live…",
+        "linguagem": "Rust",
+        "estrelas_total": 3011
+      },
+      {
+        "nome": "web-casa/divemakeup",
+        "url": "https://github.com/web-casa/divemakeup",
+        "descricao": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through scr…",
+        "linguagem": "Go",
+        "estrelas_total": 612
+      },
+      {
+        "nome": "icodehq/icode-dive",
+        "url": "https://github.com/icodehq/icode-dive",
+        "descricao": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Co…",
+        "linguagem": "Go",
+        "estrelas_total": 561
+      },
+      {
+        "nome": "EschatiaLabs/localdive",
+        "url": "https://github.com/EschatiaLabs/localdive",
+        "descricao": "The fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: locald…",
+        "linguagem": "Python",
+        "estrelas_total": 418
+      }
+    ],
+    "🗄️ SQL Server": [
+      {
+        "nome": "merge-online/sql-prompt-11",
+        "url": "https://github.com/merge-online/sql-prompt-11",
+        "descricao": "Red Gate's Sql Prompt 11 brings its T-SQL code completion and formatting tools to Windows developers, adding a suggesti…",
+        "linguagem": "Rust",
+        "estrelas_total": 192
+      },
+      {
+        "nome": "querywarm2/oracle-sql-developer",
+        "url": "https://github.com/querywarm2/oracle-sql-developer",
+        "descricao": "For database developers and DBAs, Oracle SQL Developer is the free IDE for browsing schemas, writing and running SQL, a…",
+        "linguagem": "Rust",
+        "estrelas_total": 189
+      },
+      {
+        "nome": "Tranzoe/redgate-sql-toolbelt-essentials",
+        "url": "https://github.com/Tranzoe/redgate-sql-toolbelt-essentials",
+        "descricao": "Redgate SQL Toolbelt Essentials; SQL Server development and deployment toolkit for Windows desktop; schema compare, sou…",
+        "linguagem": "Rust",
+        "estrelas_total": 189
+      },
+      {
+        "nome": "owl-client/quest-toad-for-sql-server-8",
+        "url": "https://github.com/owl-client/quest-toad-for-sql-server-8",
+        "descricao": "Quest Toad For SQL Server 8; SQL Server database management toolkit for Windows desktop; schema compare, SQL optimizati…",
+        "linguagem": "Rust",
+        "estrelas_total": 189
+      },
+      {
+        "nome": "francesd07/squirrel-sql",
+        "url": "https://github.com/francesd07/squirrel-sql",
+        "descricao": "Squirrel SQL; database client for the Windows desktop; JDBC drivers, SQL editor and object browsing, result export. Jav…",
+        "linguagem": "Rust",
+        "estrelas_total": 188
+      }
+    ],
+    "⚙️ Automação": [
+      {
+        "nome": "codebearnet984/newbluefx-totalfx",
+        "url": "https://github.com/codebearnet984/newbluefx-totalfx",
+        "descricao": "Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions, OFX plugin host suppo…",
+        "linguagem": "Rust",
+        "estrelas_total": 225
+      },
+      {
+        "nome": "Chetanm51/prodad-mercalli-v6",
+        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
+        "descricao": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
+        "linguagem": "Rust",
+        "estrelas_total": 223
+      },
+      {
+        "nome": "mehmetdong/prodad-adorage-3",
+        "url": "https://github.com/mehmetdong/prodad-adorage-3",
+        "descricao": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition librar…",
+        "linguagem": "Rust",
+        "estrelas_total": 219
+      },
+      {
+        "nome": "Fast-plus1990/newbluefx-titler-pro-7-ultimate",
+        "url": "https://github.com/Fast-plus1990/newbluefx-titler-pro-7-ultimate",
+        "descricao": "NewBlueFX Titler Pro 7 Ultimate is a titling and graphics plugin for video editors on Windows. Supports 2D and 3D title…",
+        "linguagem": "Rust",
+        "estrelas_total": 218
+      },
+      {
+        "nome": "bear-craft-node/b-r-automation-studio",
+        "url": "https://github.com/bear-craft-node/b-r-automation-studio",
+        "descricao": "B&R Automation Studio is an engineering environment used to program and configure B&R industrial controllers, drives, a…",
+        "linguagem": "Rust",
+        "estrelas_total": 190
+      }
+    ]
+  }
+}
