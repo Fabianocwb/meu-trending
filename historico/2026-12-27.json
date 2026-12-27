@@ -1,0 +1,562 @@
+{
+  "gerado_em": "2026-12-27T14:29:35.139463-03:00",
+  "trending": {
+    "🌍 Geral (todas as linguagens)": [
+      {
+        "nome": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "descricao": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "linguagem": "Python",
+        "estrelas_total": 10464,
+        "estrelas_periodo": 7764
+      },
+      {
+        "nome": "openhackai/OpenHack",
+        "url": "https://github.com/openhackai/OpenHack",
+        "descricao": "The #1 Open Source Pentest Harness",
+        "linguagem": "TypeScript",
+        "estrelas_total": 6143,
+        "estrelas_periodo": 3738
+      },
+      {
+        "nome": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "descricao": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "linguagem": "TypeScript",
+        "estrelas_total": 14214,
+        "estrelas_periodo": 8807
+      },
+      {
+        "nome": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "descricao": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. / 用 AI 构建你专属的新闻雷达",
+        "linguagem": "Python",
+        "estrelas_total": 20714,
+        "estrelas_periodo": 2691
+      },
+      {
+        "nome": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "descricao": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "linguagem": "C++",
+        "estrelas_total": 12943,
+        "estrelas_periodo": 2021
+      },
+      {
+        "nome": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "descricao": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "linguagem": "Python",
+        "estrelas_total": 13703,
+        "estrelas_periodo": 6164
+      },
+      {
+        "nome": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "descricao": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative t…",
+        "linguagem": "Rust",
+        "estrelas_total": 14839,
+        "estrelas_periodo": 3827
+      },
+      {
+        "nome": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "descricao": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…",
+        "linguagem": "Python",
+        "estrelas_total": 55390,
+        "estrelas_periodo": 3392
+      },
+      {
+        "nome": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "descricao": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "linguagem": "Python",
+        "estrelas_total": 44224,
+        "estrelas_periodo": 3586
+      },
+      {
+        "nome": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "descricao": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, ev…",
+        "linguagem": "Python",
+        "estrelas_total": 30604,
+        "estrelas_periodo": 1207
+      }
+    ],
+    "🐍 Python": [
+      {
+        "nome": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "descricao": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "linguagem": "Python",
+        "estrelas_total": 10464,
+        "estrelas_periodo": 7764
+      },
+      {
+        "nome": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "descricao": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. / 用 AI 构建你专属的新闻雷达",
+        "linguagem": "Python",
+        "estrelas_total": 20714,
+        "estrelas_periodo": 2691
+      },
+      {
+        "nome": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "descricao": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "linguagem": "Python",
+        "estrelas_total": 13703,
+        "estrelas_periodo": 6164
+      },
+      {
+        "nome": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "descricao": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…",
+        "linguagem": "Python",
+        "estrelas_total": 55390,
+        "estrelas_periodo": 3392
+      },
+      {
+        "nome": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "descricao": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "linguagem": "Python",
+        "estrelas_total": 44224,
+        "estrelas_periodo": 3586
+      },
+      {
+        "nome": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "descricao": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, ev…",
+        "linguagem": "Python",
+        "estrelas_total": 30604,
+        "estrelas_periodo": 1207
+      },
+      {
+        "nome": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "descricao": "real time face swap and one-click video deepfake with only a single image",
+        "linguagem": "Python",
+        "estrelas_total": 102611,
+        "estrelas_periodo": 2782
+      },
+      {
+        "nome": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "descricao": "the LLM vulnerability scanner",
+        "linguagem": "Python",
+        "estrelas_total": 13460,
+        "estrelas_periodo": 2811
+      },
+      {
+        "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "descricao": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "linguagem": "Python",
+        "estrelas_total": 173704,
+        "estrelas_periodo": 7219
+      },
+      {
+        "nome": "google-research/harness2",
+        "url": "https://github.com/google-research/harness2",
+        "descricao": "",
+        "linguagem": "Python",
+        "estrelas_total": 33738,
+        "estrelas_periodo": 3219
+      }
+    ],
+    "🗄️ T-SQL / SQL Server": [
+      {
+        "nome": "MemberJunction/MJ",
+        "url": "https://github.com/MemberJunction/MJ",
+        "descricao": "Main MemberJunction Repository",
+        "linguagem": "TSQL",
+        "estrelas_total": 35,
+        "estrelas_periodo": 0
+      },
+      {
+        "nome": "BrentOzarULTD/SQL-Server-First-Responder-Kit",
+        "url": "https://github.com/BrentOzarULTD/SQL-Server-First-Responder-Kit",
+        "descricao": "sp_Blitz, sp_BlitzCache, sp_BlitzFirst, sp_BlitzIndex, and other SQL Server scripts for health checks and performance t…",
+        "linguagem": "TSQL",
+        "estrelas_total": 3942,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "DataWithBaraa/sql-ultimate-course",
+        "url": "https://github.com/DataWithBaraa/sql-ultimate-course",
+        "descricao": "The materials of the free 30-hour SQL course: the databases for SQL Server, MySQL and PostgreSQL, every query of the 41…",
+        "linguagem": "TSQL",
+        "estrelas_total": 1794,
+        "estrelas_periodo": 12
+      },
+      {
+        "nome": "microsoft/fhir-server",
+        "url": "https://github.com/microsoft/fhir-server",
+        "descricao": "A service that implements the FHIR standard",
+        "linguagem": "TSQL",
+        "estrelas_total": 1408,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "DataWithBaraa/sql-data-warehouse-project",
+        "url": "https://github.com/DataWithBaraa/sql-data-warehouse-project",
+        "descricao": "Build a data warehouse in SQL Server from two source systems, a CRM and an ERP, through bronze, silver and gold. The fi…",
+        "linguagem": "TSQL",
+        "estrelas_total": 1143,
+        "estrelas_periodo": 12
+      }
+    ],
+    "🏛️ Delphi / Pascal": [
+      {
+        "nome": "doublecmd/doublecmd",
+        "url": "https://github.com/doublecmd/doublecmd",
+        "descricao": "Double Commander is a free cross platform open source file manager with two panels side by side.",
+        "linguagem": "Pascal",
+        "estrelas_total": 4983,
+        "estrelas_periodo": 33
+      },
+      {
+        "nome": "peazip/PeaZip",
+        "url": "https://github.com/peazip/PeaZip",
+        "descricao": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, co…",
+        "linguagem": "Pascal",
+        "estrelas_total": 8351,
+        "estrelas_periodo": 52
+      },
+      {
+        "nome": "keymanapp/keyman",
+        "url": "https://github.com/keymanapp/keyman",
+        "descricao": "Keyman cross platform input methods system running on Android, iOS, Linux, macOS, Windows and mobile and desktop web",
+        "linguagem": "Pascal",
+        "estrelas_total": 557,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "UltraStar-Deluxe/USDX",
+        "url": "https://github.com/UltraStar-Deluxe/USDX",
+        "descricao": "The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar™",
+        "linguagem": "Pascal",
+        "estrelas_total": 1343,
+        "estrelas_periodo": 9
+      },
+      {
+        "nome": "frostney/GocciaScript",
+        "url": "https://github.com/frostney/GocciaScript",
+        "descricao": "An ECMAScript engine for embedding, with sensible defaults that are easy to customize: host-set capabilities and limits…",
+        "linguagem": "Pascal",
+        "estrelas_total": 25,
+        "estrelas_periodo": 3
+      },
+      {
+        "nome": "benjamimgois/goverlay",
+        "url": "https://github.com/benjamimgois/goverlay",
+        "descricao": "Goverlay is an easy graphical interface to configure linux gaming applications",
+        "linguagem": "Pascal",
+        "estrelas_total": 1690,
+        "estrelas_periodo": 22
+      },
+      {
+        "nome": "FMXExpress/PasClaw",
+        "url": "https://github.com/FMXExpress/PasClaw",
+        "descricao": "Ultra-lightweight native AI agent framework written entirely in Object Pascal for Delphi and Free Pascal, designed for …",
+        "linguagem": "Pascal",
+        "estrelas_total": 74,
+        "estrelas_periodo": 1
+      },
+      {
+        "nome": "TES5Edit/TES5Edit",
+        "url": "https://github.com/TES5Edit/TES5Edit",
+        "descricao": "xEdit by Elminster; Updated and maintained by Sharlikran, Zilav, and Hlp",
+        "linguagem": "Pascal",
+        "estrelas_total": 921,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "FrankBijnen/ExifToolGui",
+        "url": "https://github.com/FrankBijnen/ExifToolGui",
+        "descricao": "A GUI for ExifTool",
+        "linguagem": "Pascal",
+        "estrelas_total": 1098,
+        "estrelas_periodo": 5
+      },
+      {
+        "nome": "stascorp/rdpwrap",
+        "url": "https://github.com/stascorp/rdpwrap",
+        "descricao": "RDP Wrapper Library",
+        "linguagem": "Pascal",
+        "estrelas_total": 17090,
+        "estrelas_periodo": 23
+      }
+    ],
+    "⚡ PowerShell": [
+      {
+        "nome": "ChrisTitusTech/winutil",
+        "url": "https://github.com/ChrisTitusTech/winutil",
+        "descricao": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+        "linguagem": "PowerShell",
+        "estrelas_total": 69211,
+        "estrelas_periodo": 918
+      },
+      {
+        "nome": "ScoopInstaller/Extras",
+        "url": "https://github.com/ScoopInstaller/Extras",
+        "descricao": "📦 The Extras bucket for Scoop.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 2197,
+        "estrelas_periodo": 5
+      },
+      {
+        "nome": "zoicware/RemoveWindowsAI",
+        "url": "https://github.com/zoicware/RemoveWindowsAI",
+        "descricao": "Force Remove Copilot, Recall and More in Windows 11",
+        "linguagem": "PowerShell",
+        "estrelas_total": 13697,
+        "estrelas_periodo": 49
+      },
+      {
+        "nome": "Atlas-OS/Atlas",
+        "url": "https://github.com/Atlas-OS/Atlas",
+        "descricao": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 22882,
+        "estrelas_periodo": 202
+      },
+      {
+        "nome": "ScoopInstaller/Main",
+        "url": "https://github.com/ScoopInstaller/Main",
+        "descricao": "📦 The default bucket for Scoop.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1898,
+        "estrelas_periodo": 1
+      },
+      {
+        "nome": "Raphire/Win11Debloat",
+        "url": "https://github.com/Raphire/Win11Debloat",
+        "descricao": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstal…",
+        "linguagem": "PowerShell",
+        "estrelas_total": 66935,
+        "estrelas_periodo": 642
+      },
+      {
+        "nome": "microsoft/CSS-Exchange",
+        "url": "https://github.com/microsoft/CSS-Exchange",
+        "descricao": "Exchange Server support tools and scripts",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1288,
+        "estrelas_periodo": 1
+      },
+      {
+        "nome": "KopterBuzz/NOMNOM",
+        "url": "https://github.com/KopterBuzz/NOMNOM",
+        "descricao": "Package Registry for Nuclear Option Mod Manager Applications",
+        "linguagem": "PowerShell",
+        "estrelas_total": 23,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "dotnet/machinelearning-samples",
+        "url": "https://github.com/dotnet/machinelearning-samples",
+        "descricao": "Samples for ML.NET, an open source and cross-platform machine learning framework for .NET.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 4688,
+        "estrelas_periodo": 2
+      },
+      {
+        "nome": "maester365/maester",
+        "url": "https://github.com/maester365/maester",
+        "descricao": "Maester is a test automation framework to help you stay in control of your Microsoft security configuration.",
+        "linguagem": "PowerShell",
+        "estrelas_total": 1265,
+        "estrelas_periodo": 13
+      }
+    ]
+  },
+  "temas": {
+    "🔍 Engenharia reversa": [
+      {
+        "nome": "GreenCoreFast/gpt-researcher",
+        "url": "https://github.com/GreenCoreFast/gpt-researcher",
+        "descricao": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+        "linguagem": "Rust",
+        "estrelas_total": 441
+      },
+      {
+        "nome": "Akchopra65/gpt-engineer",
+        "url": "https://github.com/Akchopra65/gpt-engineer",
+        "descricao": "For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and…",
+        "linguagem": "Rust",
+        "estrelas_total": 436
+      },
+      {
+        "nome": "hui-labs/gpt-pilot",
+        "url": "https://github.com/hui-labs/gpt-pilot",
+        "descricao": "For developers who automate browser work, Gpt Pilot is the Windows app that drives a real browser session from a writte…",
+        "linguagem": "Rust",
+        "estrelas_total": 434
+      },
+      {
+        "nome": "rain-star71/inspect-ai",
+        "url": "https://github.com/rain-star71/inspect-ai",
+        "descricao": "For ML teams auditing model behavior, Inspect AI is the Python framework that runs structured evaluations and logs ever…",
+        "linguagem": "Rust",
+        "estrelas_total": 433
+      },
+      {
+        "nome": "EynaExp/reva",
+        "url": "https://github.com/EynaExp/reva",
+        "descricao": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolc…",
+        "linguagem": "JavaScript",
+        "estrelas_total": 190
+      }
+    ],
+    "🤖 LLMs / IA": [
+      {
+        "nome": "erfanzar/inferrax",
+        "url": "https://github.com/erfanzar/inferrax",
+        "descricao": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+        "linguagem": "Rust",
+        "estrelas_total": 921
+      },
+      {
+        "nome": "zeeekh35k/deepseek-pojia",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "descricao": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "linguagem": "Python",
+        "estrelas_total": 690
+      },
+      {
+        "nome": "cscsearching/ai-api-price-calculator",
+        "url": "https://github.com/cscsearching/ai-api-price-calculator",
+        "descricao": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结…",
+        "linguagem": "JavaScript",
+        "estrelas_total": 480
+      },
+      {
+        "nome": "bharinosha/deepseek-harness-pojia",
+        "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+        "descricao": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+        "linguagem": "Python",
+        "estrelas_total": 352
+      },
+      {
+        "nome": "hawerjamon/gpt-pojia",
+        "url": "https://github.com/hawerjamon/gpt-pojia",
+        "descricao": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+        "linguagem": "Python",
+        "estrelas_total": 289
+      }
+    ],
+    "🦙 IA local (Ollama)": [
+      {
+        "nome": "OnlyTerp/TerpPilot",
+        "url": "https://github.com/OnlyTerp/TerpPilot",
+        "descricao": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+        "linguagem": "Python",
+        "estrelas_total": 647
+      },
+      {
+        "nome": "masonzhou848/agno-agents",
+        "url": "https://github.com/masonzhou848/agno-agents",
+        "descricao": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and …",
+        "linguagem": "Rust",
+        "estrelas_total": 440
+      },
+      {
+        "nome": "Gloriagroup/prometheus-prompts",
+        "url": "https://github.com/Gloriagroup/prometheus-prompts",
+        "descricao": "Prometheus Prompts; structured prompt library for AI workflows; versioned templates, variable substitution and reusable…",
+        "linguagem": "Rust",
+        "estrelas_total": 440
+      },
+      {
+        "nome": "cachekernel2/openai-agents-sdk",
+        "url": "https://github.com/cachekernel2/openai-agents-sdk",
+        "descricao": "OpenAI Agents SDK is a developer framework that orchestrates LLM agents, tools, and multi-agent handoffs in Python appl…",
+        "linguagem": "Rust",
+        "estrelas_total": 439
+      },
+      {
+        "nome": "Madisonkoc/llamabot",
+        "url": "https://github.com/Madisonkoc/llamabot",
+        "descricao": "Routes chat messages to local language models with tool calling and memory in Llamabot.",
+        "linguagem": "Rust",
+        "estrelas_total": 439
+      }
+    ],
+    "🗄️ SQL Server": [
+      {
+        "nome": "mahmoudEwiis/Inventory-Management-System",
+        "url": "https://github.com/mahmoudEwiis/Inventory-Management-System",
+        "descricao": "Bilingual (English/Arabic, RTL) inventory management web app built with .NET 10, ASP.NET Core Razor Pages, EF Core and …",
+        "linguagem": "C#",
+        "estrelas_total": 12
+      },
+      {
+        "nome": "sergiisyrovatchenko/ExecutionPlanViewer",
+        "url": "https://github.com/sergiisyrovatchenko/ExecutionPlanViewer",
+        "descricao": "Free GUI tool for analyzing SQL Server execution plans",
+        "linguagem": "C#",
+        "estrelas_total": 9
+      },
+      {
+        "nome": "theAbdelkader/DEPI-Microsoft-Data-Engineering-Notes",
+        "url": "https://github.com/theAbdelkader/DEPI-Microsoft-Data-Engineering-Notes",
+        "descricao": "My 6-month Data Engineering learning journey through DEPI's Microsoft Data Engineer track. Featuring 66 study sessions,…",
+        "linguagem": "Python",
+        "estrelas_total": 4
+      },
+      {
+        "nome": "mahmoudEwiis/Hotel-Booking-Management-API",
+        "url": "https://github.com/mahmoudEwiis/Hotel-Booking-Management-API",
+        "descricao": "Hotel booking REST API built with .NET 10, EF Core and SQL Server using Clean Architecture. Features JWT auth with refr…",
+        "linguagem": "C#",
+        "estrelas_total": 3
+      },
+      {
+        "nome": "Farhi-Hocine/SQL-Practice-50-Problems",
+        "url": "https://github.com/Farhi-Hocine/SQL-Practice-50-Problems",
+        "descricao": "A simbple practical SQL and database engineering repository covering database Basics design, ERD modeling, normalizatio…",
+        "linguagem": "",
+        "estrelas_total": 2
+      }
+    ],
+    "⚙️ Automação": [
+      {
+        "nome": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "descricao": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP …",
+        "linguagem": "JavaScript",
+        "estrelas_total": 3016
+      },
+      {
+        "nome": "oldfast1998/superagi",
+        "url": "https://github.com/oldfast1998/superagi",
+        "descricao": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
+        "linguagem": "Rust",
+        "estrelas_total": 434
+      },
+      {
+        "nome": "diasartem381/pipedream-mcp",
+        "url": "https://github.com/diasartem381/pipedream-mcp",
+        "descricao": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, …",
+        "linguagem": "Rust",
+        "estrelas_total": 434
+      },
+      {
+        "nome": "shoulburn-jpg/illegal-soccer-script",
+        "url": "https://github.com/shoulburn-jpg/illegal-soccer-script",
+        "descricao": "Bend shots, spot open teammates, and automate saves with Illegal Soccer Script.",
+        "linguagem": "HTML",
+        "estrelas_total": 286
+      },
+      {
+        "nome": "tazobettas/dress-to-impress-script",
+        "url": "https://github.com/tazobettas/dress-to-impress-script",
+        "descricao": "Auto-farm rewards, mark Style Showdown rivals with ESP, and automate vote prompts.",
+        "linguagem": "HTML",
+        "estrelas_total": 285
+      }
+    ]
+  }
+}
